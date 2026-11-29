@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOPPLEWORKS — build it, break it</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #22303c; font-family: system-ui, sans-serif; }
+  #wrap { width: 1280px; margin: 0 auto; }
+  #toolbar {
+    display: flex; gap: 8px; align-items: center;
+    padding: 10px 12px; background: #2e3d4a;
+  }
+  #toolbar .title { color: #ffd94d; font-weight: 800; font-size: 20px; margin-right: 8px; letter-spacing: 1px; }
+  .tool {
+    background: #4a5d6d; color: #fff; border: none; border-radius: 8px;
+    padding: 10px 14px; font-size: 15px; font-weight: 600; cursor: pointer;
+  }
+  .tool:hover { background: #5d7285; }
+  .tool.active { background: #e8a33d; color: #241a05; }
+  #score { margin-left: auto; color: #cfe3ef; font-size: 15px; font-weight: 600; }
+  #statusbar {
+    display: flex; gap: 12px; align-items: center;
+    padding: 8px 12px; background: #26333f; color: #cfe3ef; font-size: 15px;
+  }
+  #test-btn {
+    background: #2e7d32; color: #fff; border: none; border-radius: 8px;
+    padding: 8px 14px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  #test-btn:hover { background: #388e3c; }
+  canvas { display: block; background: #dcefff; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div id="toolbar"><span class="title">TOPPLEWORKS</span><span id="score">Score 0</span></div>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="statusbar">
+    <span id="goal-label">SKYLINE — Build a tower that reaches the sky line.</span>
+    <button id="test-btn" type="button">TEST BRIDGE ▶</button>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
